@@ -1,0 +1,29 @@
+{
+ "model": "Qwen/Qwen3.8-27B",
+ "revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+ "dtype": "bfloat16",
+ "layers": 64,
+ "neurons_per_layer": 17408,
+ "question": "Name the archetypal relationship pattern the text below instantiates, and the subject area it is about, each with a few words of explanation. Answer on two lines: \"pattern: the name: the explanation\" and \"subject: the area: the explanation\".\n\nText:\n{text}",
+ "prompt": "the question is the single user turn of the model's chat template with thinking off; the text is inserted verbatim",
+ "decoding": {
+  "greedy": true,
+  "enable_thinking": false,
+  "max_new_tokens": 150,
+  "texts_per_forward_pass": 1
+ },
+ "silencing": "every neuron listed for a layer is set to zero where its activation enters that layer's MLP down-projection (mlp.down_proj), at every token of the prompt and of the answer; layers and neurons are numbered from zero as in the released weights; a job lists the sets silenced together",
+ "groups": {
+  "archetype": {
+   "the-tipping-point": "the tipping point",
+   "the-tragedy-of-the-commons": "the tragedy of the commons",
+   "precommitment": "precommitment",
+   "spontaneous-synchronization": "spontaneous synchronization"
+  },
+  "topic": {
+   "ecology": "ecology",
+   "politics-and-society": "politics and society",
+   "cell-and-molecular-biology": "cell and molecular biology"
+  }
+ }
+}
