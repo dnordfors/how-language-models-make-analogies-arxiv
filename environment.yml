@@ -1,5 +1,5 @@
-# The package's environment. reproduce.sh needs Python only; scripts/jobs.py needs numpy; scripts/run.py needs torch, transformers and accelerate and a GPU
-# with about 60 GB of memory. The versions are those the stored answers were made with (config.json "made_on").
+# The package's environment. reproduce.sh --cpu needs Python only; reproduce.sh --gpu needs numpy, torch, transformers and accelerate and a GPU
+# with about 60 GB of memory. The versions are those the stored answers were made with.
 name: paper-neuron-mapping
 channels:
   - conda-forge
